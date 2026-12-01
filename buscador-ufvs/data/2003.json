@@ -1,0 +1,9 @@
+{
+  "year": 2003,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2003",
+  "fetchedAt": "2026-12-01T14:04:30.633850+00:00",
+  "sha256": "4222292f45bb21287907395bbc65dad60548db46dfe858c68ac06a20d7c650a4",
+  "firstDate": "2003-01-01",
+  "lastDate": "2003-12-31",
+  "rows": 365
+}

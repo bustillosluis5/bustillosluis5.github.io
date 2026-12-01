@@ -1,0 +1,9 @@
+{
+  "year": 2023,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2023",
+  "fetchedAt": "2026-12-01T14:08:09.038560+00:00",
+  "sha256": "2b8ac8cb3f1bad2a3d4d90b8300e51521fbb928543300b84dc8563167d78d85b",
+  "firstDate": "2023-01-01",
+  "lastDate": "2023-12-31",
+  "rows": 365
+}

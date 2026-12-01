@@ -1,0 +1,9 @@
+{
+  "year": 2010,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2010",
+  "fetchedAt": "2026-12-01T14:06:24.922806+00:00",
+  "sha256": "d05edd62cd7defceac9bf53faef65d50ed1741a7422dd897ad3ffcecd0893f39",
+  "firstDate": "2010-01-01",
+  "lastDate": "2010-12-31",
+  "rows": 365
+}

@@ -1,0 +1,58 @@
+name: Publicar sitio y sincronizar UFV
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar sitio público sin archivos internos
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          root=Path('.')
+          dest=Path('_site')
+          dest.mkdir()
+          for item in root.iterdir():
+              if item.name.startswith('.') or item.name in {'_site','scripts','README.md'}:
+                  continue
+              if item.is_dir(): shutil.copytree(item,dest/item.name)
+              else: shutil.copy2(item,dest/item.name)
+          PY
+      - name: Verificar tablas actuales del BCB
+        run: python3 scripts/sync_ufv.py --output _site/buscador-ufvs/data --allow-stored
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

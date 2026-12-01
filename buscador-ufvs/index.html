@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#476d91">
+<meta name="description" content="Consulta la UFV por fecha, convierte UFV y bolivianos y actualiza importes con las tablas oficiales del BCB. Herramienta independiente de Apps Bustillos.">
+<title>Buscador de UFVs · Consulta y calcula</title>
+<link rel="icon" type="image/png" href="icono.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#herramientas">Ir a las herramientas</a>
+<header class="header wrap">
+<a class="brand" href="/buscador-ufvs/" aria-label="Buscador de UFVs, inicio"><img src="icono.png" width="44" height="44" alt=""><span>Buscador de UFVs<small>Apps Bustillos</small></span></a>
+<nav aria-label="Principal"><a href="#herramientas">Herramientas</a><a href="#guia">Cómo funciona</a></nav>
+</header>
+<main class="wrap">
+<section class="hero">
+<div><p class="eyebrow">TUS IMPORTES, CON MÁS CLARIDAD</p><h1>La UFV que necesitas.<br><span>El cálculo, más sencillo.</span></h1><p class="intro">Consulta una fecha, convierte bolivianos o actualiza un importe. Con los valores publicados por el Banco Central de Bolivia.</p><a class="button" href="#herramientas">Comenzar un cálculo</a></div>
+<div class="hero-note"><span class="symbol" aria-hidden="true">Bs</span><p>Una herramienta.<br><strong>Varias formas de consultar.</strong></p><p class="muted">Por fecha · Conversión · Actualización<br>PDF y Excel · Historial local</p></div>
+</section>
+<div class="source"><strong>Fuente: Banco Central de Bolivia (BCB).</strong> Servicio independiente: no pertenece al BCB ni representa a ninguna entidad gubernamental. <a href="https://www.bcb.gob.bo/?q=servicios/ufv/datos_estadisticos" target="_blank" rel="noopener noreferrer">Consultar fuente oficial</a></div>
+<p id="snapshot-status" class="source" role="status">Comprobando la fecha de sincronización de las tablas…</p>
+<section id="herramientas" class="workspace" aria-labelledby="tool-title">
+<div class="tool-column"><div class="section-heading"><div><p class="eyebrow">CONSULTA Y CALCULA</p><h2 id="tool-title">Tus herramientas UFV</h2></div><a href="/buscador-ufvs/app/" class="subtle-link">Abrir solo herramientas</a></div>
+<p class="hint">Elige una opción dentro del panel. Tus cálculos se guardan en este navegador.</p>
+<div class="app-frame"><iframe id="ufv-app" src="/buscador-ufvs/app/" title="Herramientas de consulta y cálculo de UFV" allow="clipboard-write" referrerpolicy="same-origin"></iframe></div>
+<p class="hint">Para descargar un archivo, utiliza PDF o Excel en el resultado o en «Mis cálculos». Si no se abre, revisa las descargas y los permisos del navegador.</p>
+
+</div>
+<aside class="sidebar" aria-label="Ayuda y espacio publicitario"><div class="help-card"><span class="tag">ANTES DE CALCULAR</span><h3>Elige las fechas exactas</h3><p>El valor de una UFV depende de la fecha. Usa los valores publicados para el inicio y el final de tu cálculo.</p><a href="#guia">Ver cómo se calcula</a></div>
+</aside>
+</section>
+<section id="guia" class="guide" aria-labelledby="guide-title"><p class="eyebrow">ENTIENDE TU RESULTADO</p><h2 id="guide-title">Una referencia diaria, tres usos</h2><div class="guide-grid">
+<article><span class="guide-icon" aria-hidden="true">▦</span><h3>Consulta por fecha</h3><p>La UFV es una unidad de cuenta que se ajusta con base en la inflación. Su valor en bolivianos se publica por fecha: la web muestra el dato de la tabla oficial, sin estimar fechas que no tengan valor.</p></article>
+<article><span class="guide-icon" aria-hidden="true">⇄</span><h3>Convierte UFV y Bs</h3><p>Para pasar de UFV a bolivianos, multiplica la cantidad por el valor diario. Para pasar de bolivianos a UFV, divide el importe entre ese valor. El resultado corresponde a la fecha seleccionada.</p></article>
+<article><span class="guide-icon" aria-hidden="true">↗</span><h3>Actualiza un importe</h3><p>La fórmula es importe inicial × UFV final ÷ UFV inicial. Esta actualización no incluye intereses, multas ni otros cargos. Revisa las condiciones de tu trámite antes de utilizarla.</p></article></div>
+<details><summary>¿Por qué puedo ver valores de fechas futuras?</summary><p>El BCB publica valores para períodos que pueden incluir días futuros. La web muestra únicamente fechas presentes en sus tablas. La fecha máxima disponible se indica en el panel y se vuelve a comprobar al actualizar.</p></details>
+<details><summary>¿Qué pasa si no tengo internet?</summary><p>Si ya consultaste un año, la herramienta puede conservar su tabla en este navegador. Cuando utiliza datos guardados, lo indica. Para obtener tablas nuevas o verificar novedades necesitas conexión.</p></details>
+<details><summary>¿Mi historial se comparte o se sincroniza?</summary><p>No se envían los importes ni los nombres de tus cálculos a nuestro servicio. El historial se guarda en este navegador y no se sincroniza entre dispositivos. Puede perderse al borrar los datos del sitio o al usar navegación privada.</p></details>
+<details><summary>¿Los archivos tienen validez oficial?</summary><p>Los PDF y Excel son documentos informativos creados por Apps Bustillos. No son certificados del BCB ni sustituyen una verificación oficial. Incluyen la fuente y la explicación del cálculo.</p></details>
+</section>
+<section class="closing"><h2>Datos oficiales. Herramienta independiente.</h2><p>Contrasta los resultados con la fuente oficial antes de utilizarlos en decisiones económicas o trámites.</p><a href="https://www.bcb.gob.bo/?q=servicios/ufv/datos_estadisticos" target="_blank" rel="noopener noreferrer">Ir a los datos estadísticos del BCB</a></section>
+</main>
+<footer class="wrap footer"><p>Apps Bustillos · Buscador de UFVs web<br><small>Servicio gratuito · Sin publicidad activa</small></p><nav aria-label="Legal y contacto"><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a><a href="mailto:appsbustillossuport@gmail.com">Contacto</a></nav></footer>
+<script src="snapshot-status.js" defer></script></body></html>

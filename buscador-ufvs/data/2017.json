@@ -1,0 +1,9 @@
+{
+  "year": 2017,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2017",
+  "fetchedAt": "2026-12-01T14:07:18.535077+00:00",
+  "sha256": "1a7d2c139c1048afbc71df41f4592a399d205f4f6874551d4f726286f6ac7346",
+  "firstDate": "2017-01-01",
+  "lastDate": "2017-12-31",
+  "rows": 365
+}

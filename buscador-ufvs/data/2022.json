@@ -1,0 +1,9 @@
+{
+  "year": 2022,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2022",
+  "fetchedAt": "2026-12-01T14:08:07.872039+00:00",
+  "sha256": "591241dc0afab85165bc617016644528a39da8bd6550b10ba279e98ba050c45f",
+  "firstDate": "2022-01-01",
+  "lastDate": "2022-12-31",
+  "rows": 365
+}

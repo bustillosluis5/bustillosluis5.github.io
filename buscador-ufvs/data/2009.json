@@ -1,0 +1,9 @@
+{
+  "year": 2009,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2009",
+  "fetchedAt": "2026-12-01T14:06:23.642895+00:00",
+  "sha256": "28242a41591762b281dc5584acf4a74656964cf5ddf57e731b501be66a34d958",
+  "firstDate": "2009-01-01",
+  "lastDate": "2009-12-31",
+  "rows": 365
+}

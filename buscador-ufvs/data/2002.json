@@ -1,0 +1,9 @@
+{
+  "year": 2002,
+  "sourceUrl": "https://www.bcb.gob.bo/librerias/indicadores/ufv/anualods.php?gestion=2002",
+  "fetchedAt": "2026-12-01T14:04:29.363473+00:00",
+  "sha256": "b552eb72eb3bea9a0b9baec7b7b1b09201dba56598eb2b113edec174733bcef1",
+  "firstDate": "2002-01-01",
+  "lastDate": "2002-12-31",
+  "rows": 365
+}
