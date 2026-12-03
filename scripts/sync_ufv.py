@@ -30,7 +30,7 @@ def verify(payload, year):
     if f'AÑO {year}' not in ''.join(root.itertext()):
         raise ValueError('La tabla no coincide con el año')
     header = False
-    dates = []
+    values = {}
     for row in root.iter(NS + 'table-row'):
         cells = []
         for cell in row:
@@ -47,10 +47,11 @@ def verify(payload, year):
         for month in range(1,13):
             value = re.search(r'(\d+[,.]\d{5})',cells[month])
             if value and 1 <= day <= calendar.monthrange(year,month)[1] and float(value[0].replace(',','.')) > 0:
-                dates.append(date(year,month,day).isoformat())
+                values[date(year,month,day).isoformat()] = value[0].replace(',','.')
+    dates = list(values)
     if not dates:
         raise ValueError('No se encontraron valores diarios válidos')
-    return {'firstDate':min(dates),'lastDate':max(dates),'rows':len(dates)}
+    return {'firstDate':min(dates),'lastDate':max(dates),'rows':len(dates),'values':values}
 
 def sync_year(output, year):
     with urlopen(Request(source_url(year), headers={'User-Agent':'AppsBustillos-UFV-Sync/1.0'}),timeout=40) as response:
@@ -82,7 +83,7 @@ def main():
             try:
                 coverage=verify(old.read_bytes(),year)
                 saved=json.loads(old_meta.read_text())
-                if saved['sha256']==hashlib.sha256(old.read_bytes()).hexdigest() and coverage['lastDate']==f'{year}-12-31':
+                if saved['sha256']==hashlib.sha256(old.read_bytes()).hexdigest() and coverage['lastDate']==f'{year}-12-31' and isinstance(saved.get('values'),dict):
                     print(f'{year}: tabla verificada conservada',flush=True)
                     continue
             except Exception:
